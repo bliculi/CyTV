@@ -102,8 +102,8 @@ No realizar capturas ni QA visual por iniciativa propia. No presentar como proba
 * Usar `git diff --stat` para revisar el alcance de los cambios.
 * Consultar diffs completos únicamente de archivos fuente relevantes.
 * No incluir líneas `Co-Authored-By` ni `Claude-Session`.
-* No hacer commits ni push sin que formen parte de la solicitud o del flujo de entrega autorizado.
-* Cuando se solicite una entrega con push, utilizar `main`. (salvo que `PROJECT_STATE.md` indique otra rama).
+* Hacer commit y push directamente al terminar cada tarea, sin preguntar ni pedir confirmación antes de subir. Nunca usar force-push ni reescribir historial sin autorización expresa.
+* Hacer el push a `main`. (salvo que `PROJECT_STATE.md` indique otra rama).
 * No sobrescribir cambios previos de Joely.
 * Revisar los cambios existentes antes de modificar archivos.
 
